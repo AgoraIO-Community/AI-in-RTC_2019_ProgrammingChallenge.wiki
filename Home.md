@@ -11,5 +11,5 @@
 |    团队名称    | 已有成员   | 需招募成员技能   | 队长名字  | 联系方式   |  项目进度 
 |   ---------  | ----------| ------------  | -------  | ---------- |  ------
 | 疯子与傻子|[David Happ(麦索)](https://github.com/dongm2ez)|无需招募成员|麦索|dongm2ez@163.com|正在完成前端页面
-| 菜鸟党|[iamlion](https://github.com/iamlion)|无需招募成员|iamlion|1748439277@qq.com|项目计划设计初期
+| 菜鸟党|[iamlion](https://github.com/iamlion)|无需招募成员|iamlion|1748439277@qq.com|UI美术设计
 
