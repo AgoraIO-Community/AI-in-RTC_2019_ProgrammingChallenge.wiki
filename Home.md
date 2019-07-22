@@ -12,4 +12,4 @@
 |   ---------  | ----------| ------------  | -------  | ---------- |  ------
 | 疯子与傻子|[David Happ(麦索)](https://github.com/dongm2ez)|无需招募成员|麦索|dongm2ez@163.com|正在完成前端页面
 | 菜鸟党|[iamlion](https://github.com/iamlion)|无需招募成员|iamlion|1748439277@qq.com|UI美术设计
-
+| Coderlane|[monsterooo](https://github.com/monsterooo)/[spring001](https://github.com/spring001)|无需招募成员|monsterooo|createthink.net@gmail.com|项目规划完毕, 正在制作前端页面中...
