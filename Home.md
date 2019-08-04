@@ -13,3 +13,4 @@
 | 疯子与傻子|[David Happ(麦索)](https://github.com/dongm2ez)|无需招募成员|麦索|dongm2ez@163.com|正在完成前端页面
 | 菜鸟党|[iamlion](https://github.com/iamlion)|无需招募成员|iamlion|1748439277@qq.com|紧张刺激的开发ing
 | Coderlane|[monsterooo](https://github.com/monsterooo)<br/>[spring001](https://github.com/spring001)|无需招募成员|monsterooo|createthink.net@gmail.com|正在制作前端页面
+|RICHER|RICHER|iOS 项目需要组队|RICHER.TANG|544137553@qq.com|组队中
